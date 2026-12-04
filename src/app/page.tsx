@@ -15,8 +15,9 @@ import { LoginView } from "@/components/LoginView";
 import { TeacherDashboard } from "@/components/TeacherDashboard";
 import { AdminDashboard } from "@/components/AdminDashboard";
 import { ProfileModal } from "@/components/ProfileModal";
+import { BrandLogoMark } from "@/components/BrandLogo";
 import { hasDefaultPinWarning, setDefaultPinWarning } from "@/lib/authUtils";
-import { GraduationCap, ArrowLeftRight, ShieldAlert, X } from "lucide-react";
+import { ArrowLeftRight, ShieldAlert, X } from "lucide-react";
 
 export default function Home() {
   const [currentUser, setCurrentUser] = useState<User | null>(null);
@@ -103,8 +104,8 @@ export default function Home() {
     return (
       <div className="min-h-screen bg-slate-50 flex items-center justify-center">
         <div className="text-center space-y-3">
-          <div className="w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center mx-auto animate-bounce shadow-md">
-            <GraduationCap className="w-6 h-6" />
+          <div className="w-14 h-14 rounded-2xl bg-linear-to-br from-teal-600 to-teal-700 text-white flex items-center justify-center mx-auto animate-pulse shadow-md">
+            <BrandLogoMark variant="dark" className="w-8 h-8" />
           </div>
           <p className="text-xs font-bold text-slate-600">Memuat My School ID...</p>
         </div>

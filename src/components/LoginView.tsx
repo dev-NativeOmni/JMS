@@ -24,8 +24,8 @@ import {
   verifySecret,
 } from "@/lib/authUtils";
 import { verifyTotpCode } from "@/lib/totpUtils";
+import { BrandLogoMark } from "./BrandLogo";
 import {
-  School,
   CheckCircle2,
   AlertCircle,
   ArrowRight,
@@ -313,10 +313,10 @@ export const LoginView: React.FC<LoginViewProps> = ({
           <button
             type="button"
             onClick={handleOpenSuperAdminModal}
-            className="w-14 h-14 mx-auto rounded-2xl bg-teal-600 hover:bg-teal-700 active:scale-95 text-white flex items-center justify-center shadow-lg shadow-teal-600/20 mb-3 transition cursor-pointer group"
+            className="w-14 h-14 mx-auto rounded-2xl bg-linear-to-br from-teal-600 to-teal-700 hover:from-teal-700 hover:to-teal-800 active:scale-95 text-white flex items-center justify-center shadow-lg shadow-teal-600/20 mb-3 transition cursor-pointer group"
             aria-label="Logo My School ID"
           >
-            <School className="w-8 h-8 group-hover:scale-110 transition" />
+            <BrandLogoMark variant="dark" className="w-9 h-9 group-hover:scale-105 transition" />
           </button>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
             My School ID

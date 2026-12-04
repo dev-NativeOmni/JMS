@@ -4,8 +4,8 @@ import React, { useState } from "react";
 import { Institution, User } from "@/lib/types";
 import { isFirebaseConfigured } from "@/lib/firebase";
 import { ProfileModal } from "./ProfileModal";
+import { BrandLogoMark } from "./BrandLogo";
 import {
-  School,
   LogOut,
   ChevronDown,
   Building2,
@@ -51,7 +51,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="flex items-center justify-between h-16">
             {/* Sisi Kiri: Brand & Logo Sekolah */}
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center font-bold text-lg shadow-sm overflow-hidden shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-linear-to-br from-teal-600 to-teal-700 text-white flex items-center justify-center font-bold text-lg shadow-sm overflow-hidden shrink-0">
                 {hasImageLogo ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
@@ -60,7 +60,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                     className="w-full h-full object-contain bg-white p-0.5 rounded-xl"
                   />
                 ) : (
-                  <School className="w-5 h-5" />
+                  <BrandLogoMark variant="dark" className="w-6 h-6" />
                 )}
               </div>
               <div>
