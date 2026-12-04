@@ -1,0 +1,18 @@
+<svg viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mysch-icon-bg" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="22" fill="url(#mysch-icon-bg)" />
+  <path
+    d="M16 74V22C16 18.686 18.686 16 22 16H29.2C31.76 16 34.16 17.24 35.64 19.33L48 36.8V57.5L32 35.2V74C32 77.314 29.314 80 26 80H22C18.686 80 16 77.314 16 74Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M80 74V22C80 18.686 77.314 16 74 16H66.8C64.24 16 61.84 17.24 60.36 19.33L48 36.8V57.5L64 35.2V74C64 77.314 66.686 80 70 80H74C77.314 80 80 77.314 80 74Z"
+    fill="#99F6E4"
+  />
+  <rect x="41.5" y="67" width="13" height="13" rx="4.2" fill="#5EEAD4" />
+</svg>

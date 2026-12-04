@@ -6,12 +6,6 @@ export const metadata: Metadata = {
   title: "My School ID — Agenda Harian & Presensi Mengajar Guru",
   description: "Web App My School ID: Jurnal Harian Guru, Presensi Siswa, dan Manajemen Jadwal Multi-Lembaga",
   manifest: "/manifest.json",
-  icons: {
-    icon: [
-      { url: "/icon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico" },
-    ],
-  },
 };
 
 export const viewport: Viewport = {
